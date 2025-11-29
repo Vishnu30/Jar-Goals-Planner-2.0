@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jar Goals Planner 2.0 – Concept</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-logo">J</div>
+        <div class="brand-text">
+          <h1>Jar Goals Planner 2.0</h1>
+          <p>Smart, Jar-style savings stacks that adapt to your life.</p>
+        </div>
+      </div>
+      <span class="tag">Concept product • Static demo</span>
+    </header>
+
+    <main class="layout">
+      <!-- LEFT: INPUTS -->
+      <section class="panel input-panel">
+        <h2 class="panel-title">Tell us about your money</h2>
+        <p class="panel-subtitle">
+          We’ll create a personalised stack of goals with feasibility scores and daily save plans.
+        </p>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="income">Monthly Income (₹)</label>
+            <input id="income" type="number" min="1000" step="500" value="50000" />
+          </div>
+
+          <div class="field">
+            <label for="spending">Spending Behaviour</label>
+            <select id="spending">
+              <option value="low">Disciplined • Low</option>
+              <option value="medium" selected>Balanced • Medium</option>
+              <option value="high">Impulse-prone • High</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="life">Life Stage</label>
+            <select id="life">
+              <option value="student">Student / Early Career</option>
+              <option value="earner" selected>Working Professional</option>
+              <option value="family">Family Stage</option>
+              <option value="gig">Freelancer / Gig Worker</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="volatility">Income Volatility</label>
+            <select id="volatility">
+              <option value="stable" selected>Stable</option>
+              <option value="some">Somewhat volatile</option>
+              <option value="high">Highly volatile</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="generateBtn" class="primary-btn">
+          ⚡ Generate Smart Goal Stack
+        </button>
+
+        <p class="hint">
+          No login. No data saved. Pure concept experience for Jar’s product team.
+        </p>
+      </section>
+
+      <!-- RIGHT: OUTPUTS -->
+      <section class="panel output-panel">
+        <div id="emptyState" class="empty-state">
+          <h2>See your Jar-style savings plan</h2>
+          <p>Fill in your details and we’ll generate a realistic mix of safety, lifestyle and wealth goals.</p>
+          <ul>
+            <li>Multiple goals with feasibility scores</li>
+            <li>Expected return band for each goal</li>
+            <li>Daily save recommendation per goal</li>
+            <li>Plan snapshot with total monthly commitment</li>
+          </ul>
+        </div>
+
+        <div id="resultsWrapper" class="hidden">
+          <section class="results-section">
+            <div class="section-header">
+              <h3>Goal Collections</h3>
+              <span class="chip chip-soft">Tap to load a pre-built stack</span>
+            </div>
+            <div id="collectionsGrid" class="collections-grid"></div>
+          </section>
+
+          <section class="results-section">
+            <div class="section-header">
+              <h2>Your Smart Goal Stack</h2>
+              <span class="chip" id="personaChip"></span>
+            </div>
+            <p class="section-subtitle">
+              A balanced set of goals tuned to your income, spending and volatility profile.
+            </p>
+            <div id="goalsGrid" class="goals-grid"></div>
+          </section>
+
+          <section class="results-section">
+            <div class="section-header">
+              <h3>Plan Snapshot</h3>
+            </div>
+            <div id="planSummary" class="plan-summary"></div>
+          </section>
+
+          <section class="results-section">
+            <div class="section-header">
+              <h3>Goal Collections</h3>
+              <span class="chip chip-soft">Tap to load a pre-built stack</span>
+            </div>
+            <div id="collectionsGrid" class="collections-grid"></div>
+          </section>
+
+          <section class="results-section">
+            <div class="section-header">
+              <h3>Behaviour & Risk Insights</h3>
+            </div>
+            <div id="insightsList" class="insights-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Designed as a concept product demo for Jar • Built as a static GitHub page.</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
